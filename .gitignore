@@ -1,0 +1,8 @@
+.nexus-state/
+dist/
+__pycache__/
+*.pyc
+*.log
+*.jsonl
+packaging/vsync-locker/native/bin/
+packaging/vsync-locker/native/dist-bin/
